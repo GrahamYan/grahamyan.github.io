@@ -152,21 +152,17 @@
 
 // Featured research carousel (home page)
 .feat {
-  margin: 2.5rem 0 .5rem;
+  margin-bottom: .5rem;
+
+  > h2 {
+    margin-bottom: 1rem;
+  }
 
   *,
   *::before,
   *::after {
     box-sizing: border-box;
   }
-}
-
-.feat-eyebrow {
-  font-size: .72rem;
-  letter-spacing: .22em;
-  text-transform: uppercase;
-  color: var(--gray-600);
-  margin-bottom: .9rem;
 }
 
 .feat-track {
@@ -202,7 +198,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 2.2rem;
+  --pad: 2.2rem;
+  padding: var(--pad);
 
   img {
     max-width: 100%;
@@ -239,18 +236,14 @@
 }
 
 .feat-tag {
-  font-size: .7rem;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  color: var(--a);
+  font-size: .85rem;
   font-weight: 600;
-  margin-bottom: .9rem;
+  color: var(--a);
+  margin-bottom: .6rem;
 }
 
 .feat-title {
-  font-size: 1.75rem;
-  line-height: 1.22;
-  font-weight: 600;
+  font-size: 1.6rem;
   margin: 0 0 1rem;
   color: #14202a;
 }
@@ -270,6 +263,9 @@
   gap: .6rem;
 
   a {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
     font-size: .8rem;
     font-weight: 500;
     color: var(--a);
@@ -284,6 +280,35 @@
       color: #fff;
       background: var(--a);
     }
+  }
+
+  svg {
+    flex: none;
+    width: 15px;
+    height: 15px;
+    fill: currentColor;
+  }
+}
+
+// Survey slide: the figure's own stage colours, aligned with the figure
+.feat-slide--stages {
+  .feat-media {
+    background: linear-gradient(90deg,
+    #f8f3eb calc(var(--pad) + (100% - 2 * var(--pad)) * 0),
+    #ebede4 calc(var(--pad) + (100% - 2 * var(--pad)) * .14),
+    #dbe5dc calc(var(--pad) + (100% - 2 * var(--pad)) * .19),
+    #cbded4 calc(var(--pad) + (100% - 2 * var(--pad)) * .24),
+    #c2dad1 calc(var(--pad) + (100% - 2 * var(--pad)) * .30),
+    #c2dbdb calc(var(--pad) + (100% - 2 * var(--pad)) * .42),
+    #c2dce4 calc(var(--pad) + (100% - 2 * var(--pad)) * .55),
+    #c2dce9 calc(var(--pad) + (100% - 2 * var(--pad)) * .61),
+    #d1deeb calc(var(--pad) + (100% - 2 * var(--pad)) * .71),
+    #dfe0ed calc(var(--pad) + (100% - 2 * var(--pad)) * .82),
+    #eae1ef calc(var(--pad) + (100% - 2 * var(--pad)) * 1));
+  }
+
+  .feat-glow {
+    opacity: .35;
   }
 }
 
@@ -344,7 +369,7 @@
     position: relative;
     width: 100%;
     height: 230px;
-    padding: 1rem;
+    --pad: 1rem;
   }
 
   .feat-panel {
@@ -356,6 +381,6 @@
   }
 
   .feat-title {
-    font-size: 1.35rem;
+    font-size: 1.3rem;
   }
 }
