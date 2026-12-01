@@ -34,8 +34,10 @@
 
   --text-font: Times, "Times New Roman", "Free Serif", "Noto Serif", TimesNewRomanPSMT, "Droid Serif";
 
-  --link-color: var(--blue);
-  --link-hover-color: #1c7ed6;
+  --link-color: #0b7285;
+  --link-hover-color: #08596a;
+  --accent-soft: rgba(11, 114, 133, 0.1);
+  --card-bg: rgba(0, 0, 0, 0.025);
 
   --heading-color: var(--gray-900);
 
@@ -58,8 +60,10 @@
 
     --heading-color: #fff;
 
-    --link-color: var(--blue-300);
-    --link-hover-color: var(--blue-400);
+    --link-color: #66d9e8;
+    --link-hover-color: #99e9f2;
+    --accent-soft: rgba(102, 217, 232, 0.12);
+    --card-bg: rgba(255, 255, 255, 0.03);
 
     --border-color: rgba(255,255,255,.15);
 
