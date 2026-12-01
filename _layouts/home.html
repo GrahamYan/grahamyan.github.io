@@ -32,6 +32,85 @@ layout: default
   </div>
 </section>
 
+<!-- ================= Featured research ================= -->
+<section class="feat" aria-label="Featured research">
+  <div class="feat-eyebrow">Featured research</div>
+  <div class="feat-track">
+    <article class="feat-slide" style="--a: #276860; --t1: #f6f0e6; --t2: #e1ede8;">
+      <img class="feat-glow" src="/assets/featured/omniqec-workflow.webp" alt="" aria-hidden="true">
+      <div class="feat-media"><img src="/assets/featured/omniqec-workflow.webp" alt="OmniQEC workflow: an orchestrator routes a user query through a fast loop (generative search agent and code characterization) and a slow loop (circuit synthesis and circuit evaluation)."></div>
+      <div class="feat-panel">
+        <div class="feat-tag">Featured · arXiv 2026</div>
+        <h3 class="feat-title">OmniQEC: an AI scientist for discovering practical QEC codes</h3>
+        <p class="feat-desc">An LLM-orchestrated generate–evaluate–refine loop searches qLDPC families and ranks candidates by circuit-level logical error rate. It finds codes that beat bivariate-bicycle codes at 98- and 240-qubit budgets.</p>
+        <div class="feat-links">
+          <a href="https://arxiv.org/abs/2607.25865" target="_blank" rel="noopener">Paper ↗</a>
+          <a href="https://grahamyan.github.io/OmniQEC/" target="_blank" rel="noopener">Project page ↗</a>
+        </div>
+      </div>
+    </article>
+    <article class="feat-slide" style="--a: #2f6fb5; --t1: #edf3fb; --t2: #f8efe1;">
+      <img class="feat-glow" src="/ntu-decoder/assets/figure-1a.png" alt="" aria-hidden="true">
+      <div class="feat-media"><img src="/ntu-decoder/assets/figure-1a.png" alt="Spatial and temporal scale invariance of surface and bivariate bicycle codes, which lets a decoder trained at small distance transfer to larger ones."></div>
+      <div class="feat-panel">
+        <div class="feat-tag">Featured · arXiv 2026</div>
+        <h3 class="feat-title">Foundation decoders: train small, decode large</h3>
+        <p class="feat-desc">Neural transfer unification carries what a transformer learns on small codes to large ones. It beats correlated matching at distance 19, scales to distance 25, and surpasses Relay-BP on BB codes at low error rates.</p>
+        <div class="feat-links">
+          <a href="https://arxiv.org/abs/2606.27119" target="_blank" rel="noopener">Paper ↗</a>
+          <a href="https://grahamyan.github.io/ntu-decoder/" target="_blank" rel="noopener">Project page ↗</a>
+          <a href="https://github.com/GrahamYan/ntu-decoder" target="_blank" rel="noopener">Code ↗</a>
+          <a href="https://huggingface.co/Dreamworldsmile/ntu-surface-code-decoder" target="_blank" rel="noopener">Weights ↗</a>
+        </div>
+      </div>
+    </article>
+    <article class="feat-slide" style="--a: #2f6b5e; --t1: #e9f4ef; --t2: #e4eef3;">
+      <img class="feat-glow" src="/assets/featured/pp-pipeline.webp" alt="" aria-hidden="true">
+      <div class="feat-media"><img src="/assets/featured/pp-pipeline.webp" alt="Precision Pyramid pipeline: graph and temporal convolution at W1A2, scatter to data qubits and mean-pooling at W1A4, and a W1A32 decision layer."></div>
+      <div class="feat-panel">
+        <div class="feat-tag">NeurIPS 2026</div>
+        <h3 class="feat-title">Precision Pyramid: real-time neural decoding on FPGA</h3>
+        <p class="feat-desc">Binary weights everywhere, with activation precision that climbs A2 → A4 → A32. Over 99% of the compute stays on LUTs, decoding surface codes in under 1 µs (post-route) and edging out Relay-BP on BB codes.</p>
+        <div class="feat-links">
+          <a href="https://github.com/RockfireTip/Precision-Pyramid" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="feat-nav">
+    <div class="feat-dots">
+      <button type="button" class="on" aria-label="Show slide 1"></button>
+      <button type="button" aria-label="Show slide 2"></button>
+      <button type="button" aria-label="Show slide 3"></button>
+    </div>
+    <div class="feat-arrows">
+      <button type="button" class="feat-prev" aria-label="Previous slide">←</button>
+      <button type="button" class="feat-next" aria-label="Next slide">→</button>
+    </div>
+  </div>
+</section>
+<script>
+  (function () {
+    var root = document.querySelector('.feat');
+    if (!root) return;
+    var track = root.querySelector('.feat-track');
+    var slides = root.querySelectorAll('.feat-slide');
+    var dots = root.querySelectorAll('.feat-dots button');
+    function current() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(i) {
+      var n = slides.length;
+      track.scrollTo({ left: ((i % n) + n) % n * track.clientWidth });
+    }
+    dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+    root.querySelector('.feat-prev').addEventListener('click', function () { go(current() - 1); });
+    root.querySelector('.feat-next').addEventListener('click', function () { go(current() + 1); });
+    track.addEventListener('scroll', function () {
+      var c = current();
+      dots.forEach(function (d, i) { d.classList.toggle('on', i === c); });
+    });
+  })();
+</script>
+
 <hr style="margin-top: 3.5rem; margin-bottom: 3.5rem; border: 0; border-top: 1px solid var(--border-color);">
 
 
