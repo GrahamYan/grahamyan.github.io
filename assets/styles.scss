@@ -74,7 +74,7 @@
   }
 
   .content > main {
-    max-width: 60rem;
+    max-width: 74rem;
     margin-left: auto;
     margin-right: auto;
   }
@@ -147,5 +147,215 @@
   a {
     color: inherit;
     text-decoration: underline;
+  }
+}
+
+// Featured research carousel (home page)
+.feat {
+  margin: 2.5rem 0 .5rem;
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+}
+
+.feat-eyebrow {
+  font-size: .72rem;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gray-600);
+  margin-bottom: .9rem;
+}
+
+.feat-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  border-radius: 22px;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.feat-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  position: relative;
+  min-height: 440px;
+  border-radius: 22px;
+  overflow: hidden;
+  background: linear-gradient(115deg, var(--t1) 0%, var(--t2) 100%);
+  border: 1px solid rgba(0, 0, 0, .06);
+}
+
+.feat-media {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 57%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.2rem;
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    mix-blend-mode: multiply;
+  }
+}
+
+.feat-glow {
+  position: absolute;
+  top: -10%;
+  right: -15%;
+  width: 75%;
+  height: 120%;
+  object-fit: cover;
+  filter: blur(38px) saturate(1.7);
+  opacity: .55;
+  pointer-events: none;
+}
+
+.feat-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 43%;
+  padding: 2.6rem 2.6rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  -webkit-backdrop-filter: blur(26px) saturate(150%);
+  backdrop-filter: blur(26px) saturate(150%);
+  background: rgba(255, 255, 255, .52);
+  border-left: 1px solid rgba(255, 255, 255, .7);
+}
+
+.feat-tag {
+  font-size: .7rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--a);
+  font-weight: 600;
+  margin-bottom: .9rem;
+}
+
+.feat-title {
+  font-size: 1.75rem;
+  line-height: 1.22;
+  font-weight: 600;
+  margin: 0 0 1rem;
+  color: #14202a;
+}
+
+.feat-desc {
+  font-size: .95rem;
+  line-height: 1.62;
+  color: #3b4a52;
+  margin: 0;
+}
+
+.feat-links {
+  margin-top: auto;
+  padding-top: 1.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+
+  a {
+    font-size: .8rem;
+    font-weight: 500;
+    color: var(--a);
+    text-decoration: none;
+    border: 1px solid var(--a);
+    border-radius: 6px;
+    padding: .38rem .85rem;
+    background: rgba(255, 255, 255, .45);
+
+    &:hover,
+    &:focus {
+      color: #fff;
+      background: var(--a);
+    }
+  }
+}
+
+.feat-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: .9rem;
+}
+
+.feat-dots {
+  display: flex;
+  gap: .5rem;
+
+  button {
+    width: 28px;
+    height: 4px;
+    border: 0;
+    border-radius: 2px;
+    padding: 0;
+    background: var(--gray-400);
+    opacity: .5;
+    cursor: pointer;
+
+    &.on {
+      background: var(--link-color);
+      opacity: 1;
+    }
+  }
+}
+
+.feat-arrows button {
+  width: 38px;
+  height: 38px;
+  margin-left: .4rem;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  background: transparent;
+  color: var(--body-color);
+  font-size: 1rem;
+  cursor: pointer;
+
+  &:hover,
+  &:focus {
+    border-color: var(--link-color);
+    color: var(--link-color);
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .feat-slide {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .feat-media {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    padding: 1rem;
+  }
+
+  .feat-panel {
+    position: relative;
+    width: 100%;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, .7);
+    padding: 1.5rem;
+  }
+
+  .feat-title {
+    font-size: 1.35rem;
   }
 }
