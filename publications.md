@@ -6,11 +6,46 @@ permalink: /publications/
 
 ### 2026
 
+* **G Yan**, S Li, P Ma, Q Zhang, P Ma, J Wang, M-H Hsieh, Y Du. 
+  "OmniQEC: discovering practical quantum error-correcting codes by an AI scientist." 
+  *arXiv preprint arXiv:2607.25865*, 2026.
+  <br>
+  <a href="https://arxiv.org/abs/2607.25865" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://grahamyan.github.io/OmniQEC/" style="color: #00f2fe; font-weight: bold; margin-left: 0.5rem;" target="_blank">[Project page]</a> 
+
+<div style="margin-bottom: 1.2rem;"></div>
+
+* **G Yan**, S Li, S Xiao, P Ma, H Cao, F Pan, Y Du. 
+  "Efficient foundation decoders for fault-tolerant quantum computing." 
+  *arXiv preprint arXiv:2606.27119*, 2026.
+  <br>
+  <a href="https://arxiv.org/abs/2606.27119" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://grahamyan.github.io/ntu-decoder/" style="color: #00f2fe; font-weight: bold; margin-left: 0.5rem;" target="_blank">[Project page]</a> 
+
+<div style="margin-bottom: 1.2rem;"></div>
+
+* Z Zhong, **G Yan**†, S Li, P Ma, Y Du†. († corresponding author)  
+  "Precision-Pyramid: Towards real-time neural decoding for fault-tolerant quantum computing." 
+  In *Advances in Neural Information Processing Systems (NeurIPS)*, 2026.
+  <br>
+  <a href="https://github.com/RockfireTip/Precision-Pyramid" style="color: #00f2fe; font-weight: bold;" target="_blank">[Code]</a> 
+
+<div style="margin-bottom: 1.2rem;"></div>
+
 * **G Yan**, S Li, Y Du. 
   "Rethink the Role of Neural Decoders in Quantum Error Correction." 
   In *International Conference on Machine Learning (ICML)*, 2026.
   <br>
-  <a href="https://arxiv.org" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://arxiv.org/abs/2605.12046" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
+
+<div style="margin-bottom: 1.2rem;"></div>
+
+* **G Yan**, W Wu, Y Chen, K Pan, X Lu, Z Zhou, Y Wang, R Wang, J Yan. 
+  "AI-Empowered Quantum Circuit Synthesis and Compilation Optimization: Overview and Prospects." 
+  *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*, 2026.
+  <br>
+  <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11614772" style="color: #00f2fe; font-weight: bold;" target="_blank">[Paper]</a> 
+  <a href="https://arxiv.org/abs/2407.00736" style="color: #00f2fe; font-weight: bold; margin-left: 0.5rem;" target="_blank">[arXiv]</a> 
 
 <div style="margin-bottom: 1.2rem;"></div>
 
@@ -18,7 +53,7 @@ permalink: /publications/
   "Maximum Likelihood Decoding of Quantum Error Correction Codes." 
   *arXiv preprint arXiv:2605.17230*, 2026.
   <br>
-  <a href="https://arxiv.org" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://arxiv.org/abs/2605.17230" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
 
 <div style="margin-bottom: 1.2rem;"></div>
 
@@ -40,19 +75,11 @@ permalink: /publications/
   "Sample-efficient quantum error mitigation via classical learning surrogates." 
   *arXiv preprint arXiv:2511.07092*, 2025.
   <br>
-  <a href="https://arxiv.org" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://arxiv.org/abs/2511.07092" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
 
 ---
 
 ### 2024
-
-* **G Yan**, W Wu, Y Chen, K Pan, X Lu, Z Zhou, Y Wang, R Wang, J Yan. 
-  "Quantum circuit synthesis and compilation optimization: Overview and prospects." 
-  *arXiv preprint arXiv:2407.00736*, 2024.
-  <br>
-  <a href="https://arxiv.org" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a>
-
-<div style="margin-bottom: 1.2rem;"></div>
 
 * W Wu, Y Wang, **G Yan**, Y Zhao, B Zhang, J Yan. 
   "On reducing the execution latency of superconducting quantum processors via quantum job scheduling." 
@@ -70,7 +97,7 @@ permalink: /publications/
   "Universal Hamming Weight Preserving Variational Quantum Ansatz." 
   *arXiv preprint arXiv:2412.04825*, 2024.
   <br>
-  <a href="https://arxiv.org" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a>
+  <a href="https://arxiv.org/abs/2412.04825" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a>
 
 <div style="margin-bottom: 1.2rem;"></div>
 
