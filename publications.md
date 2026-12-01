@@ -10,8 +10,8 @@ permalink: /publications/
   "OmniQEC: discovering practical quantum error-correcting codes by an AI scientist." 
   *arXiv preprint arXiv:2607.25865*, 2026.
   <br>
-  <a href="https://arxiv.org/abs/2607.25865" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
-  <a href="https://grahamyan.github.io/OmniQEC/" style="color: #00f2fe; font-weight: bold; margin-left: 0.5rem;" target="_blank">[Project page]</a> 
+  <a href="https://arxiv.org/abs/2607.25865" style="font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://grahamyan.github.io/OmniQEC/" style="font-weight: bold; margin-left: 0.5rem;" target="_blank">[Project page]</a> 
 
 <div style="margin-bottom: 1.2rem;"></div>
 
@@ -19,8 +19,8 @@ permalink: /publications/
   "Efficient foundation decoders for fault-tolerant quantum computing." 
   *arXiv preprint arXiv:2606.27119*, 2026.
   <br>
-  <a href="https://arxiv.org/abs/2606.27119" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
-  <a href="https://grahamyan.github.io/ntu-decoder/" style="color: #00f2fe; font-weight: bold; margin-left: 0.5rem;" target="_blank">[Project page]</a> 
+  <a href="https://arxiv.org/abs/2606.27119" style="font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://grahamyan.github.io/ntu-decoder/" style="font-weight: bold; margin-left: 0.5rem;" target="_blank">[Project page]</a> 
 
 <div style="margin-bottom: 1.2rem;"></div>
 
@@ -28,7 +28,7 @@ permalink: /publications/
   "Precision-Pyramid: Towards real-time neural decoding for fault-tolerant quantum computing." 
   In *Advances in Neural Information Processing Systems (NeurIPS)*, 2026.
   <br>
-  <a href="https://github.com/RockfireTip/Precision-Pyramid" style="color: #00f2fe; font-weight: bold;" target="_blank">[Code]</a> 
+  <a href="https://github.com/RockfireTip/Precision-Pyramid" style="font-weight: bold;" target="_blank">[Code]</a> 
 
 <div style="margin-bottom: 1.2rem;"></div>
 
@@ -36,7 +36,7 @@ permalink: /publications/
   "Rethink the Role of Neural Decoders in Quantum Error Correction." 
   In *International Conference on Machine Learning (ICML)*, 2026.
   <br>
-  <a href="https://arxiv.org/abs/2605.12046" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://arxiv.org/abs/2605.12046" style="font-weight: bold;" target="_blank">[arXiv]</a> 
 
 <div style="margin-bottom: 1.2rem;"></div>
 
@@ -44,8 +44,8 @@ permalink: /publications/
   "AI-Empowered Quantum Circuit Synthesis and Compilation Optimization: Overview and Prospects." 
   *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*, 2026.
   <br>
-  <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11614772" style="color: #00f2fe; font-weight: bold;" target="_blank">[Paper]</a> 
-  <a href="https://arxiv.org/abs/2407.00736" style="color: #00f2fe; font-weight: bold; margin-left: 0.5rem;" target="_blank">[arXiv]</a> 
+  <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11614772" style="font-weight: bold;" target="_blank">[Paper]</a> 
+  <a href="https://arxiv.org/abs/2407.00736" style="font-weight: bold; margin-left: 0.5rem;" target="_blank">[arXiv]</a> 
 
 <div style="margin-bottom: 1.2rem;"></div>
 
@@ -53,7 +53,7 @@ permalink: /publications/
   "Maximum Likelihood Decoding of Quantum Error Correction Codes." 
   *arXiv preprint arXiv:2605.17230*, 2026.
   <br>
-  <a href="https://arxiv.org/abs/2605.17230" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://arxiv.org/abs/2605.17230" style="font-weight: bold;" target="_blank">[arXiv]</a> 
 
 <div style="margin-bottom: 1.2rem;"></div>
 
@@ -75,7 +75,7 @@ permalink: /publications/
   "Sample-efficient quantum error mitigation via classical learning surrogates." 
   *arXiv preprint arXiv:2511.07092*, 2025.
   <br>
-  <a href="https://arxiv.org/abs/2511.07092" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a> 
+  <a href="https://arxiv.org/abs/2511.07092" style="font-weight: bold;" target="_blank">[arXiv]</a> 
 
 ---
 
@@ -97,7 +97,7 @@ permalink: /publications/
   "Universal Hamming Weight Preserving Variational Quantum Ansatz." 
   *arXiv preprint arXiv:2412.04825*, 2024.
   <br>
-  <a href="https://arxiv.org/abs/2412.04825" style="color: #00f2fe; font-weight: bold;" target="_blank">[arXiv]</a>
+  <a href="https://arxiv.org/abs/2412.04825" style="font-weight: bold;" target="_blank">[arXiv]</a>
 
 <div style="margin-bottom: 1.2rem;"></div>
 
