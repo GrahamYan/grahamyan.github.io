@@ -52,3 +52,99 @@
     margin-left: var(--spacer);
   }
 }
+
+// ---------------------------------------------------------------------------
+// Site overrides
+// ---------------------------------------------------------------------------
+
+// One font family on every page (the theme used Times for page bodies)
+:root {
+  --text-font: var(--body-font);
+}
+
+// Wider sidebar (1/3) and content (2/3); the empty right column is hidden
+@media (min-width: $md-width) {
+  .sidebar-left.pure-u-md-1-4 {
+    width: 33.3333%;
+  }
+
+  .content.pure-u-md-1-2 {
+    margin-left: 33.3333%;
+    width: 66.6667%;
+  }
+
+  .content > main {
+    max-width: 60rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.sidebar-right:not(:has(.toc-wrapper)) {
+  display: none;
+}
+
+// Darken the cover photo behind the name so the white text stays readable
+.sidebar-left {
+  background-position: 45% center;
+}
+
+.sidebar-left::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, .10) 0%, rgba(0, 0, 0, .35) 30%, rgba(0, 0, 0, .55) 50%, rgba(0, 0, 0, .35) 72%, rgba(0, 0, 0, .15) 100%);
+  pointer-events: none;
+}
+
+.masthead {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 47.99rem) {
+  .sidebar-left {
+    position: relative;
+  }
+}
+
+// Avatar: larger circle with a tighter crop on the face
+.avatar {
+  width: min(190px, 45%);
+  aspect-ratio: 1;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, .9), 0 6px 18px rgba(0, 0, 0, .35);
+}
+
+.avatar .avatar-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  transform: scale(1.35);
+  transform-origin: 77% 19%;
+}
+
+@media (max-width: 47.99rem) {
+  .avatar {
+    width: 110px;
+  }
+}
+
+// Cover photo credit (CC BY 4.0)
+.cover-credit {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: .5rem;
+  z-index: 1;
+  text-align: center;
+  font-size: .65rem;
+  opacity: .75;
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}
