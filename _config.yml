@@ -5,7 +5,7 @@ url: https://grahamyan.github.io
 avatar: /head.jpg
 paginate: 5
 permalink: pretty
-cover_image: /bg.jpg
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Hive%2C_NTU_%28II%29.jpg?width=1920"
 
 # Gems
 plugins:
