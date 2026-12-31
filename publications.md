@@ -4,6 +4,14 @@ title: Publications
 permalink: /publications/
 ---
 
+### 2027
+
+* Y Wang, R Zhang, P Ma, S Li, **G Yan**†, Y Du†. († corresponding author)  
+  "Automated search for quantum subsystem codes with an AI scientist." 
+  In *International Conference on Learning Representations (ICLR)*, 2027.
+
+---
+
 ### 2026
 
 * **G Yan**, S Li, P Ma, Q Zhang, P Ma, J Wang, M-H Hsieh, Y Du. 
